@@ -25,3 +25,4 @@ REQ-011 Search Performance: The system shall display search results within 3 sec
 REQ-012 E-book Support: The system shall support e-book access in a future release.
 
 REQ-013 Advanced Recommendations: The system shall provide book recommendations in a future release.
+Baseline Version: 1.0
