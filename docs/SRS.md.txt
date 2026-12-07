@@ -1,28 +1,28 @@
-LIBRARY SYSTEM – SOFTWARE REQUIREMENTS SPECIFICATION
+# Software Requirements Specification: Online Library System
 
-REQ-001 Member Registration: The system shall allow new members to register.
+## Version History
 
-REQ-002 Member Login: The system shall allow registered members to log in.
+| Version | Description |
+|---|---|
+| v0.1 | Initial draft of 13 requirements |
+| v1.0 | Approved baseline |
 
-REQ-003 Search Catalogue: The system shall allow users to search books by title or author.
+## 3. Sample Prioritized Requirements
 
-REQ-004 Borrow Book: The system shall allow members to borrow available books.
+| ID | Requirement | Type | MoSCoW | Source | Acceptance Criteria |
+|---|---|---|---|---|---|
+| REQ-001 | The system shall allow a visitor to register as a member using name, member ID and email. | Functional | Must | Librarian interview | A duplicate member ID is rejected; a confirmation email is sent. |
+| REQ-002 | The system shall allow a registered member to log in with email and password. | Functional | Must | Student survey | After 3 failed attempts the account is locked for 15 minutes. |
+| REQ-003 | The system shall allow a member to search the catalogue by title, author or ISBN. | Functional | Must | Student survey | A partial title returns matching books; no match shows “No results found”. |
+| REQ-004 | The system shall allow a registered member to borrow up to 5 books at a time. | Functional | Must | Librarian interview | A 6th borrow is refused with a message. |
+| REQ-005 | The system shall allow a librarian to record the return of a book and mark it available. | Functional | Must | Issue-desk observation | After return, the book shows as Available in search. |
+| REQ-006 | The system shall set a loan period of 14 days and display the due date. | Functional | Must | Library policy document | Due date = borrow date + 14 days and is shown on the borrow confirmation. |
+| REQ-007 | The system shall charge a fine of Rs. 20 per day for each day a book is overdue beyond a 3-day grace period. | Functional | Should | Workshop (conflict resolved) | Fine = Rs. 20 × (days late − 3), minimum 0. A book 5 days late costs Rs. 40. |
+| REQ-008 | The system shall email a reminder to the member 2 days before the due date. | Functional | Should | Student survey | Email is sent 48 hours before the due date. |
+| REQ-009 | The system shall allow a member to reserve a book that is currently on loan. | Functional | Should | Student survey | Member is notified when the book is returned; reservation is held for 2 days. |
+| REQ-010 | The system shall allow a librarian to add, edit and remove catalogue records. | Functional | Must | Librarian interview | A new record appears in search results immediately after saving. |
+| REQ-011 | The system shall display search results within 3 seconds for 95% of queries on a catalogue of up to 50,000 records. | Non-functional | Should | Workshop with IT team | A load test shows the 95th percentile response time is 3 seconds or less. |
+| REQ-012 | The system shall suggest up to 5 books based on a member’s borrowing history. | Functional | Could | Workshop | Suggestions exclude books the member already borrowed. |
+| REQ-013 | The system shall provide a native mobile app. | Functional | Won’t (this release) | Student survey | Not applicable: deferred to a later release. |
 
-REQ-005 Return Book: The system shall allow members to return borrowed books.
-
-REQ-006 Renew Book: The system shall allow members to renew borrowed books.
-
-REQ-007 Fine Calculation: The system shall calculate fines for overdue books.
-
-REQ-008 Notifications: The system shall notify members about due dates.
-
-REQ-009 Book Availability: The system shall display book availability.
-
-REQ-010 Catalogue Management: The system shall allow librarians to manage book records.
-
-REQ-011 Search Performance: The system shall display search results within 3 seconds for 95% of queries.
-
-REQ-012 E-book Support: The system shall support e-book access in a future release.
-
-REQ-013 Advanced Recommendations: The system shall provide book recommendations in a future release.
-Baseline Version: 1.0
+**Baseline Version: 1.0**
